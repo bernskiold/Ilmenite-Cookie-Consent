@@ -42,7 +42,7 @@
   "devDependencies": {
     "@playwright/test": "1.65.1",
     "@wordpress/scripts": "^37.2.0",
-    "@wp-playground/cli": "3.1.65",
+    "@wp-playground/cli": "3.1.66",
     "sass": "^1.108.2"
   },
   "allowScripts": {
