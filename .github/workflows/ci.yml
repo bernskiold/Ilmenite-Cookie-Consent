@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ '7.2', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4' ]
+        php: [ '7.2', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5', '8.6' ]
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
@@ -61,7 +61,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ '7.2', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4' ]
+        php: [ '7.2', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5', '8.6' ]
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
@@ -79,9 +79,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # Latest WordPress on the default and newest PHP.
+          # Latest WordPress on the default and newer PHP versions.
           - { wp: latest, php: '8.3' }
           - { wp: latest, php: '8.4' }
+          # PHP 8.6 joins here once @wp-playground/cli supports it.
+          - { wp: latest, php: '8.5' }
           # Oldest WordPress the plugin supports ("Requires at least" in readme.txt),
           # on the oldest PHP WordPress Playground offers.
           - { wp: '5.0', php: '7.4' }
